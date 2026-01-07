@@ -26,7 +26,7 @@ cd turtle-race-game
 ### 2. Run the game
 
 ```bash
-python main.py
+python race_turtle.py
 
 ```
 
