@@ -55,7 +55,7 @@ def verify_winner(variable,name):
         for i, item in enumerate(turtles_defs):
              #   "a"        {'variable':"a","color":"red"}   -> "a"         
             variable_item = item.get("variable")
-#                   "a"    é igual "a"
+#                   "a" is equal "a"
             if variable_item == name:
                 defs = turtles_defs[i]
                 defs_color = defs.get("color")
